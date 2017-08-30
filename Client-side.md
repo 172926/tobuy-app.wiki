@@ -3,3 +3,6 @@ Client side of the application represents a mobile phone application. It was bui
 
 From the team behind [Apache Cordova](https://cordova.apache.org/), the Adobe PhoneGap framework is an open source distribution of Cordova — providing the advantage of technology created by a diverse team of pros along with a robust developer community — plus access to the PhoneGap toolset, so you can get to mobile faster.
 
+### Ajax
+
+
