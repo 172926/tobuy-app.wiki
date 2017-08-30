@@ -6,6 +6,6 @@ This application will not leave you disappointed.
 
 ### Architecture
 
-* Front end: HTML, CSS, JS, JQuery Mobile framework | Branch: master
-* Middle tier: RESTful API hosted on Node.js        | Branch: api
-* Back end: MySQL                                   | Branch: database
+* [Front end](https://github.com/172926/tobuy-app/wiki/Client-side): HTML, CSS, JS, JQuery Mobile framework | Branch: master
+* [Middle tier](https://github.com/172926/tobuy-app/wiki/Server-side): RESTful API hosted on Node.js        | Branch: api
+* [Back end](https://github.com/172926/tobuy-app/wiki/Database): MySQL                                   | Branch: database
