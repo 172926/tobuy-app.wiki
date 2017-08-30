@@ -8,10 +8,13 @@ This wiki includes descriptions of tools and technologies used for this project.
 
 ## Used technologies
 
-[https://github.com/172926/tobuy-app/wiki/Tehnologies](https://github.com/172926/tobuy-app/wiki/Technologies)
+[Tehnologies](https://github.com/172926/tobuy-app/wiki/Technologies)
 
 ## Client side description
 
 [Client side](https://github.com/172926/tobuy-app/wiki/Client-side)
 
-## 
+## Server side description
+
+[Server side](https://github.com/172926/tobuy-app/wiki/Server-side)
+
