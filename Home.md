@@ -18,3 +18,10 @@ This wiki includes descriptions of tools and technologies used for this project.
 
 [Server side](https://github.com/172926/tobuy-app/wiki/Server-side)
 
+## Database description
+
+[Database](https://github.com/172926/tobuy-app/wiki/Database)
+
+## Useful links
+
+[References](https://github.com/172926/tobuy-app/wiki/References)
