@@ -6,6 +6,8 @@ This application will not leave you disappointed.
 
 ### Architecture
 
-* [Front end](https://github.com/172926/tobuy-app/wiki/Client-side): ![HTML CSS JS](https://raw.githubusercontent.com/172926/tobuy-app/master/www/img/web.png), Ajax, JQuery Mobile framework | Branch: master
+![HTML CSS JS](https://raw.githubusercontent.com/172926/tobuy-app/master/www/img/web.png)
+
+* [Front end](https://github.com/172926/tobuy-app/wiki/Client-side): HTML CSS JS, Ajax, JQuery Mobile framework | Branch: master
 * [Middle tier](https://github.com/172926/tobuy-app/wiki/Server-side): RESTful API hosted on Node.js        | Branch: api
 * [Back end](https://github.com/172926/tobuy-app/wiki/Database): MySQL                                   | Branch: database
