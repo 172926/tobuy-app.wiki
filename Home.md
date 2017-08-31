@@ -1,3 +1,5 @@
+![tobuy-logo](https://raw.githubusercontent.com/172926/tobuy-app/master/www/icon-small.png) 
+
 Welcome to the tobuy-app wiki!
 
 This wiki includes descriptions of tools and technologies used for this project.
