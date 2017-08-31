@@ -1,5 +1,6 @@
 # Application description
 
+![Logo](https://raw.githubusercontent.com/172926/tobuy-app/master/www/splash.png)
 
 ToBuy application is designed to serve as a shoping list, however ways to use this application are limited only by your imagination.
 
