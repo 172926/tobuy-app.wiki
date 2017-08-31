@@ -9,8 +9,4 @@
 [Node.js](https://nodejs.org/en/)
  
 [Project Page](https://172926.github.io/tobuy-app/)
- 
-[]()
- 
-[]()
- 
+
