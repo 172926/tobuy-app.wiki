@@ -1,6 +1,6 @@
 ### Hosting
 
-![HTML CSS JS](https://raw.githubusercontent.com/172926/tobuy-app/master/www/img/node.js.png)
+![node](https://raw.githubusercontent.com/172926/tobuy-app/master/www/img/nodejs.png)
 
 Server side of the application is hosted on AWS Cloud EC2 service using Node.js as a web server.
 
