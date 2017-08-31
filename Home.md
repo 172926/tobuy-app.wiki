@@ -1,4 +1,4 @@
-![tobuy-logo](https://raw.githubusercontent.com/172926/tobuy-app/master/www/icon-small.png) 
+![tobuy-logo](https://raw.githubusercontent.com/172926/tobuy-app/master/www/icon.png) 
 
 Welcome to the tobuy-app wiki!
 
